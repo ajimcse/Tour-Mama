@@ -1,0 +1,56 @@
+body {
+      background: linear-gradient(#ffffff, #d2c0e9);
+      min-height: 100vh;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      margin: 0;
+      padding: 0;
+}
+
+.banner-container {
+
+      width: 87.5%;
+      margin: 0 auto;
+      background-image: url(images/hero-bg.png);
+      background-repeat: no-repeat;
+      background-size: cover;
+
+}
+
+.banner {
+      display: flex;
+      margin: 100px auto 120px auto;
+      justify-content: space-between;
+      border-radius: 30px;
+      padding: 20px 30px;
+}
+
+.banner-title {
+      font-size: 55px;
+
+}
+
+.banner-title span {
+      color: #F411CF;
+}
+
+.btn {
+      background-color: #7c3aed;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+}
+
+.btn2 {
+      gap: 20px;
+      padding: 12px 24px;
+
+      border-radius: 10px;
+      font-size: 16px;
+
+      transition: 0.3s;
+}
